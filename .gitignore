@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Base de données locale (ne doit jamais être versionnée : contenu du presse-papiers)
+*.db
+
+# Packaging
+*.zip
